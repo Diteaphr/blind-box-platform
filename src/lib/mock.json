@@ -1,0 +1,136 @@
+{
+  "brands": [
+    {
+      "id": "b1",
+      "name": "POP MART",
+      "logo_url": "https://example.com/popmart-logo.png",
+      "description": "泡泡瑪特"
+    },
+    {
+      "id": "b2",
+      "name": "日系 IP",
+      "logo_url": "https://example.com/jp-ip.png",
+      "description": "三麗鷗、吉伊卡哇等"
+    }
+  ],
+  "series": [
+    {
+      "id": "s1",
+      "brand_id": "b1",
+      "name": "MOLLY",
+      "release_date": "2022-01-01",
+      "total_roles": 12,
+      "cover_image": "https://placehold.co/200x200/F4D0D0/FFFFFF/png?text=MOLLY"
+    },
+    {
+      "id": "s2",
+      "brand_id": "b1",
+      "name": "DIMOO",
+      "release_date": "2023-02-14",
+      "total_roles": 12,
+      "cover_image": "https://placehold.co/200x200/FCE8C0/FFFFFF/png?text=DIMOO"
+    },
+    {
+      "id": "s3",
+      "brand_id": "b1",
+      "name": "LABUBU",
+      "release_date": "2023-05-01",
+      "total_roles": 12,
+      "cover_image": "https://placehold.co/200x200/52433B/FFFFFF/png?text=LABUBU"
+    },
+    {
+      "id": "s4",
+      "brand_id": "b1",
+      "name": "SKULLPANDA",
+      "release_date": "2023-08-20",
+      "total_roles": 12,
+      "cover_image": "https://placehold.co/200x200/E3D7D7/FFFFFF/png?text=SKULL"
+    },
+    {
+      "id": "s5",
+      "brand_id": "b1",
+      "name": "CRYBABY",
+      "release_date": "2024-01-10",
+      "total_roles": 12,
+      "cover_image": "https://placehold.co/200x200/F1B3B3/FFFFFF/png?text=CRY"
+    },
+    {
+      "id": "s6",
+      "brand_id": "b1",
+      "name": "HIRONO",
+      "release_date": "2024-03-01",
+      "total_roles": 12,
+      "cover_image": "https://placehold.co/200x200/B2A595/FFFFFF/png?text=HIRONO"
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "series_id": "s6",
+      "name": "HIRONO小野兔毛絨公仔",
+      "type": "regular",
+      "rarity_rate": "1/12",
+      "official_price": 59,
+      "wants": 1,
+      "image_url": "https://placehold.co/300x400/222222/FFFFFF/png?text=HIRONO"
+    },
+    {
+      "id": "i2",
+      "series_id": "s2",
+      "name": "Dimoo膽小獅",
+      "type": "hidden",
+      "rarity_rate": "1/144",
+      "official_price": 59,
+      "wants": 3,
+      "image_url": "https://placehold.co/300x400/FCE8C0/000000/png?text=Dimoo"
+    },
+    {
+      "id": "i3",
+      "series_id": "s4",
+      "name": "The Vampire",
+      "type": "regular",
+      "rarity_rate": "1/12",
+      "official_price": 69,
+      "wants": 5,
+      "image_url": "https://placehold.co/300x400/555555/FFFFFF/png?text=Vampire"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "item_id": "i1",
+      "title": "花生惡作劇",
+      "price": 500,
+      "seller": "蔬菜",
+      "tag": "免包手",
+      "image_url": "https://placehold.co/300x400/775533/FFFFFF/png?text=Item"
+    },
+    {
+       "id": "p2",
+       "item_id": "i2",
+       "title": "Dimoo膽小獅",
+       "price": 400,
+       "seller": "alice",
+       "tag": "免包手",
+       "image_url": "https://placehold.co/300x400/EECC99/FFFFFF/png?text=Dimoo"
+    },
+    {
+       "id": "p3",
+       "item_id": null,
+       "title": "出清一些盲盒！！有卡無盒！！",
+       "price": 150,
+       "seller": "呱呱呱呱",
+       "tag": "免包手",
+       "image_url": "https://placehold.co/300x400/334466/FFFFFF/png?text=Multi"
+    },
+    {
+       "id": "p4",
+       "item_id": "i3",
+       "title": "出走的月亮-弦月彎彎",
+       "price": 350,
+       "seller": "落羽松",
+       "tag": "",
+       "image_url": "https://placehold.co/300x400/111133/FFFFFF/png?text=Moon"
+    }
+  ]
+}
