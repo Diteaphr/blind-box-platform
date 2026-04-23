@@ -1,0 +1,84 @@
+{
+  "brands": [
+    {
+      "id": "pop-mart",
+      "name": "POP MART",
+      "display_name": "泡泡瑪特"
+    }
+  ],
+  "series": [
+    {
+      "id": "labubu",
+      "brand_id": "pop-mart",
+      "name": "LABUBU",
+      "cover_image_url": "/mock/series/labubu.svg"
+    },
+    {
+      "id": "dimoo",
+      "brand_id": "pop-mart",
+      "name": "DIMOO",
+      "cover_image_url": "/mock/series/dimoo.svg"
+    },
+    {
+      "id": "molly",
+      "brand_id": "pop-mart",
+      "name": "MOLLY",
+      "cover_image_url": "/mock/series/molly.svg"
+    },
+    {
+      "id": "crybaby",
+      "brand_id": "pop-mart",
+      "name": "CRYBABY",
+      "cover_image_url": "/mock/series/crybaby.svg"
+    },
+    {
+      "id": "pucky",
+      "brand_id": "pop-mart",
+      "name": "PUCKY",
+      "cover_image_url": "/mock/series/pucky.svg"
+    }
+  ],
+  "items": [
+    {
+      "id": "labubu-001",
+      "series_id": "labubu",
+      "name": "LABUBU - Classic",
+      "image_url": "/mock/items/labubu-001.svg",
+      "official_price": 330,
+      "rarity": "regular"
+    },
+    {
+      "id": "dimoo-001",
+      "series_id": "dimoo",
+      "name": "DIMOO - Dream",
+      "image_url": "/mock/items/dimoo-001.svg",
+      "official_price": 330,
+      "rarity": "regular"
+    },
+    {
+      "id": "labubu-002",
+      "series_id": "labubu",
+      "name": "LABUBU - Hidden",
+      "image_url": "/mock/items/labubu-002.svg",
+      "official_price": 330,
+      "rarity": "hidden"
+    },
+    {
+      "id": "molly-001",
+      "series_id": "molly",
+      "name": "MOLLY - Pop",
+      "image_url": "/mock/items/molly-001.svg",
+      "official_price": 330,
+      "rarity": "regular"
+    },
+    {
+      "id": "crybaby-001",
+      "series_id": "crybaby",
+      "name": "CRYBABY - Tears",
+      "image_url": "/mock/items/crybaby-001.svg",
+      "official_price": 330,
+      "rarity": "regular"
+    }
+  ]
+}
+
